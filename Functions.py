@@ -1,0 +1,1 @@
+#pass, why  we study f^n programming python
